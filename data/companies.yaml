@@ -1,0 +1,47 @@
+# Target companies for job ingestion.
+# Each board was verified against the live public API on `verified`.
+# `board` is the company's identifier on its ATS (Greenhouse "board token",
+# Lever "site" name, Comeet "company UID").
+
+companies:
+  - name: Wiz
+    ats: greenhouse
+    board: wizinc
+    verified: 2026-12-21
+  - name: Riskified
+    ats: greenhouse
+    board: riskified
+    verified: 2026-12-21
+  - name: Similarweb
+    ats: greenhouse
+    board: similarweb
+    verified: 2026-12-21
+  - name: Payoneer
+    ats: greenhouse
+    board: payoneer
+    verified: 2026-12-21
+  - name: JFrog
+    ats: greenhouse
+    board: jfrog
+    verified: 2026-12-21
+  - name: AppsFlyer
+    ats: greenhouse
+    board: appsflyer
+    verified: 2026-12-21
+  - name: Cato Networks
+    ats: greenhouse
+    board: catonetworks
+    verified: 2026-12-21
+  - name: NICE
+    ats: greenhouse
+    board: nice
+    verified: 2026-12-21
+  - name: Via
+    ats: greenhouse
+    board: via
+    verified: 2026-12-21
+  - name: WalkMe
+    ats: lever
+    board: walkme
+    verified: 2026-12-21
+  # TODO(milestone 1): add at least one Comeet company once its UID is verified.
