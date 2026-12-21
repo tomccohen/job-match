@@ -20,7 +20,7 @@ your skills, and shows exactly what's missing for each one.
 ## Features (MVP)
 
 1. **Job ingestion**: fetches open roles from public ATS job-board APIs
-   (Greenhouse, Lever, Comeet) on a schedule. No scraping.
+   (Greenhouse, Lever) on a schedule. No scraping.
 2. **Normalized job model**: one `Job` schema across all sources, stored in PostgreSQL.
 3. **Skill extraction**: finds skills in job text using a skills dictionary with synonyms
    (e.g. `JS` → `JavaScript`).
@@ -35,8 +35,8 @@ your skills, and shows exactly what's missing for each one.
 ```
  ATS APIs ──► ingestion ──► normalize ──► PostgreSQL ◄── API (FastAPI)
 (Greenhouse,   (per-source    (Job model)      │             │
- Lever,         clients)                       ▼             ▼
- Comeet)                               skill extraction   profiles, ranked
+ Lever)         clients)                       ▼             ▼
+                                       skill extraction   profiles, ranked
                                        TF-IDF index       matches, search
 ```
 
@@ -51,7 +51,7 @@ src/jobmatch/
 ├── main.py            # FastAPI app
 ├── db/                # models and database session
 ├── ingestion/
-│   └── sources/       # one client per ATS (Greenhouse, Lever, Comeet)
+│   └── sources/       # one client per ATS (Greenhouse, Lever)
 ├── skills/            # skill extraction + skills dictionary
 ├── matching/          # match score + missing skills
 ├── search/            # TF-IDF search

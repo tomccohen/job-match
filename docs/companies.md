@@ -17,7 +17,6 @@ whose location mentions an Israeli city, so the totals change daily.
 | NICE          | Greenhouse | `nice`         | 156        | 18           |
 | Via           | Greenhouse | `via`          | 181        | 22           |
 | WalkMe        | Lever      | `walkme`       | 36         | 8            |
-| _TBD_         | Comeet     | _UID pending_  |            |              |
 
 The machine-readable version used by the ingestion code is [`data/companies.yaml`](../data/companies.yaml).
 
@@ -28,7 +27,15 @@ The machine-readable version used by the ingestion code is [`data/companies.yaml
 - **Endpoint:** `GET https://boards-api.greenhouse.io/v1/boards/{board_token}/jobs`
   (add `?content=true` to include descriptions).
 - **Auth:** none for read access (verified: the requests above used no credentials).
-- **Terms:** _not yet reviewed._ Official docs: https://developers.greenhouse.io/job-board.html
+- **Terms:** reviewed the [official API docs](https://docs.greenhouse.io/job-board.html) on
+  2026-12-21. They are technical docs, not terms of use:
+  - The API is described as giving a company access to its own offices, departments and
+    published jobs, so it can build its own careers page. Third-party use is not mentioned:
+    neither allowed nor forbidden.
+  - "Requests may be rate limited for security and traffic reasons." No numbers are given.
+  - No attribution requirement. Each job includes an `absolute_url` pointing to the original
+    posting, which we use to link back.
+  - Not yet reviewed: Greenhouse's general Terms of Service.
 
 ### Lever: Postings API
 
@@ -44,16 +51,23 @@ The machine-readable version used by the ingestion code is [`data/companies.yaml
   - CORS is allowed only from the company's own domains. This doesn't affect us, because we
     call the API from our backend, not from a browser.
 
-### Comeet: Careers API
+### Comeet: not used
 
-- **Endpoint:** `GET https://www.comeet.co/careers-api/2.0/company/{company_uid}/positions?token={token}`
-- **Auth:** each company has a UID and a careers-API token, which are published on its
-  Comeet careers page.
-- **Terms:** _not yet reviewed._ Official docs: https://developers.comeet.com
+Comeet was a candidate source but is **excluded** because its terms don't allow this use.
+From the [Comeet API Terms of Use](https://recruit-support.sparkhire.com/hc/en-us/articles/40045047401371-Terms-of-Use-for-Comeet-API),
+reviewed on 2026-12-21:
+
+- The API may be used only for and on behalf of the organization, for purposes Comeet
+  defines. It's meant for a company to show its own jobs on its own site, not for
+  aggregating jobs from many companies.
+- It's forbidden to build a product that is similar to or competes with Comeet's API or
+  platform, or to collect data with robots or crawlers beyond what the documented API allows.
+- Comeet may block access without notice if it suspects misuse.
 
 ## Usage policy for this project
 
 - Read-only. We never submit applications.
 - At most one refresh per company per scheduled run (a few times a day).
-- Every job links back to the original posting, and the company stays the source of truth.
+- Every job links back to the original posting (Greenhouse `absolute_url`, Lever
+  `hostedUrl`), and the company stays the source of truth.
 - No scraping of LinkedIn or any site without a documented public API.
