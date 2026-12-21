@@ -8,12 +8,14 @@ seeker's skill profile, explaining **what's missing** for each role.
 
 ## Why
 
-<!-- TODO(Tom): rewrite this section in your own words. It's your elevator pitch. -->
-
-Job seekers, especially students and juniors, read dozens of job descriptions to answer two
+Looking for a tech job means reading dozens of job descriptions, one by one, to answer two
 questions: *"Which of these roles fit me best?"* and *"What am I missing for the ones I want?"*
-job-match answers both automatically: it collects open roles straight from companies' own job
-boards, extracts the skills each role asks for, and compares them to your skills.
+For students and juniors this is especially hard: every posting lists a different mix of
+technologies, and it's not clear which gaps matter most.
+
+job-match answers both questions automatically. It collects open roles straight from
+companies' own job boards, extracts the skills each role asks for, ranks the roles against
+your skills, and shows exactly what's missing for each one.
 
 ## Features (MVP)
 
