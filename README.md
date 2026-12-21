@@ -25,7 +25,8 @@ boards, extracts the skills each role asks for, and compares them to your skills
 4. **User profiles**: an API for creating a profile with a list of skills.
 5. **Match scoring**: ranks jobs for a profile and lists the missing skills per job.
 6. **Free-text search**: TF-IDF search over job titles and descriptions.
-7. **Production basics**: Docker, GitHub Actions CI, live demo.
+7. **Production basics**: Docker, GitHub Actions CI, and a simple web demo page (ranked
+   matches with missing skills, plus search) deployed as a live demo.
 
 ## How it works
 
