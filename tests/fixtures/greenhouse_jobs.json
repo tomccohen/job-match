@@ -1,0 +1,127 @@
+{
+  "jobs": [
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/similarweb/jobs/8487065",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3678991,
+      "location": {
+        "name": "Tel Aviv, Israel"
+      },
+      "metadata": [
+        {
+          "id": 3909555,
+          "name": "Reason for opening",
+          "value": "Replacement",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4764814,
+          "name": "Job Name",
+          "value": "Data Engineer",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8487065,
+      "updated_at": "2026-12-15T08:28:51-05:00",
+      "requisition_id": "1532",
+      "title": "AI Engineer",
+      "company_name": "Similarweb",
+      "first_published": "2026-12-15T04:22:02-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;h2&gt;&lt;strong&gt;About Similarweb&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Every business wants to win its market. Similarweb makes that possible with AI-powered digital data and intelligence that help companies make smarter decisions, uncover opportunities, and stay ahead.&lt;/p&gt;\n&lt;p&gt;From websites and apps to search, marketplaces, and AI, we provide a comprehensive view of the digital world. Thousands of global customers, including Google, eBay, and Adidas, rely on Similarweb to understand their markets, benchmark competitors, and identify new opportunities for growth. As a publicly traded company (NYSE: SMWB), we&#39;ve built a strong global foundation while continuing to expand what&#39;s possible with digital data.&lt;/p&gt;\n&lt;p&gt;As AI reshapes how people search, shop, and decide, we cover the entire AI landscape - collaborating with leaders like Manus, Perplexity, and NIQ to put accurate, real-world digital intelligence directly where AI agents work.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Join the team shaping the future of digital intelligence and help businesses win in the AI era!&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;The role: AI Engineer | AI Platform team&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;We are looking for a AI Engineer to join our AI Platform team.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;Why this role, why now?&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;AI is changing how every team at Similarweb works — how we research, how we build, how we sell, and how we support our customers. Rather than have every team solve the same hard problems from scratch, we are building a single, company-wide AI platform that everyone builds on.&lt;/p&gt;\n&lt;p&gt;As an AI Engineer on the AI Platform team, you will build that foundation: the agent runtime, the tool and data layer, the model gateway, and the evaluation and observability infrastructure that turn AI experiments into reliable production systems. Your users are Similarwebbers — engineers, analysts, data scientists, and business teams across the organization — and your work is what lets them ship agents and AI-powered workflows in days rather than quarters. This is a high-leverage, horizontal role. You will not be building one AI feature; you will be building the platform that dozens of AI use cases run on, and setting the standards for how AI is built and operated at Similarweb.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;How you&#39;ll make an impact&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Design and build the core agent platform — runtime, orchestration, state and memory management, and a shared agent SDK that teams across the company use instead of rebuilding foundations.&lt;/li&gt;\n&lt;li&gt;&amp;nbsp;Build and operate the tool and connector layer, including MCP servers that expose Similarweb data, internal systems, and third-party services to agents in a consistent, safe way.&lt;/li&gt;\n&lt;li&gt;&amp;nbsp;Develop LLM-based agents for high-value internal workflows, and turn the reusable parts of each one back into platform capabilities.&lt;/li&gt;\n&lt;li&gt;Implement integrations that let agents take automated actions on behalf of users, streamlining workflows and reducing manual overhead. Model gateway and governance&lt;/li&gt;\n&lt;li&gt;Establish secure-by-default patterns: permissioning and data-access boundaries, PII handling, prompt injection defenses, and audit logging, in line with Similarweb’s security and privacy standards.&lt;/li&gt;\n&lt;li&gt;Continuously evaluate and improve the performance of AI models and agents to ensure high-quality, data-driven results.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;This role is for you if you bring&amp;nbsp;&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;5+ years of experience in software engineering, with strong proficiency in Python.&lt;/li&gt;\n&lt;li&gt;Hands-on experience with LangGraph, LangChain, or similar frameworks for building AI agents.&lt;/li&gt;\n&lt;li&gt;Strong understanding of LLMs, prompt engineering, and AI agent architectures.&lt;/li&gt;\n&lt;li&gt;Solid grounding in production engineering: REST APIs, asynchronous services, integrating external data sources, containers, and CI/CD.&lt;/li&gt;\n&lt;li&gt;Strong collaboration and communication skills, including with non-engineering stakeholders across the business.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Preferred Skills:&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Familiarity with the AI Agents ecosystem, including different LLM providers, vector store solutions, MCPs, and more.&lt;/li&gt;\n&lt;li&gt;Experience with evaluating LLM performance and quality, and with LLM observability tooling&lt;/li&gt;\n&lt;li&gt;LLMOps experience: cost and latency optimization, semantic caching, model routing, and capacity planning.&lt;/li&gt;\n&lt;li&gt;Experience designing RAG systems over large or heterogeneous data sources.&lt;/li&gt;\n&lt;li&gt;Awareness of AI-specific security and safety concerns, and how to mitigate them in a multi-tenant internal platform.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Familiarity with cloud environments, especially AWS, and with Kubernetes and infrastructure-as-code.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Why Similarweb? (And what&#39;s in it for you)&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;A product people actually love:&lt;/strong&gt; 99% of our employees say the product is a top reason they joined. You&#39;ll work on real Big Data and AI challenges that shape how the world&#39;s biggest companies operate.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Room for your big ideas:&lt;/strong&gt; We move fast and value initiative. If you see a better way to build or solve something, you&#39;ll have the autonomy to make it happen.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Growth without limits:&lt;/strong&gt; From internal mobility across departments to personalized coaching and learning budgets, we invest in where you want to go next.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Hybrid collaboration:&lt;/strong&gt; Collaborating with colleagues in the office creates a more connected, unified culture. Our best work is a product of face-to-face collaboration, with the flexibility to work partially from home.&lt;/li&gt;\n&lt;li&gt;&lt;strong&gt;Great perks and benefits:&lt;/strong&gt; Competitive packages and comprehensive support designed so you can focus on what you love.&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;We will handle your application and information related to your application in accordance with the Applicant Privacy Policy available &lt;a href=&quot;https://www.similarweb.com/corp/legal/applicant-privacy-policies/&quot; target=&quot;_blank&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;",
+      "departments": [
+        {
+          "id": 7114,
+          "name": "R&D",
+          "child_ids": [],
+          "parent_id": null
+        }
+      ],
+      "offices": [
+        {
+          "id": 4439,
+          "name": "Tel Aviv",
+          "location": "Tel Aviv-Yafo, Israel",
+          "child_ids": [],
+          "parent_id": 245997
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": false,
+      "ai_opt_out_request_url": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/similarweb/jobs/8203750",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 3550627,
+      "location": {
+        "name": "Tokyo"
+      },
+      "metadata": [
+        {
+          "id": 3909555,
+          "name": "Reason for opening",
+          "value": "Replacement",
+          "value_type": "single_select"
+        },
+        {
+          "id": 4764814,
+          "name": "Job Name",
+          "value": "Sales Manager",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8203750,
+      "updated_at": "2026-12-04T05:53:03-05:00",
+      "requisition_id": "1485",
+      "title": "Account Executive, Mid-Market & Enterprise",
+      "company_name": "Similarweb",
+      "first_published": "2026-09-15T06:15:46-04:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;p&gt;At Similarweb, we are revolutionizing the way businesses interact with the digital world by revealing to them everything that happens online.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Our unique data and solutions empower thousands of customers globally, including industry giants like Google, eBay, and Adidas, to make game-changing decisions that drive their digital strategies.&lt;/p&gt;\n&lt;p&gt;In 2021, we went public on the New York Stock Exchange, and we continue to reach new heights! Come work alongside Similarwebbers across the globe who are bright, curious, practical and good people.&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;We’re looking for an &lt;strong&gt;Account Executive, Mid-market &amp;amp; Enterprise &lt;/strong&gt;to increase Similarweb’s market share by creating and cultivating new accounts. This role will report to our Country Manager (Japan &amp;amp; Korea) based in Japan.&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Why is this role so important at Similarweb?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;Similarweb’s digital intelligence solutions serve thousands of customers across many different industries and use cases around the world, and we haven’t even scraped the barrel of our total addressable market.&lt;/p&gt;\n&lt;p&gt;As an Account Executive for Mid-Market and Enterprise accounts, you will control the entire sales cycle, and develop critical relationships with our medium size business prospects.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;With customers who love the product, strong brand recognition, and a supportive team behind you, you’ll be set up for success to meet your sales quotas.&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;So, what are the main expectations from the role?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Your role as part of the&lt;strong&gt;&amp;nbsp;Sales team&lt;/strong&gt;&lt;strong&gt;&lt;em&gt; &lt;/em&gt;&lt;/strong&gt;means your deliverables include but not restricted to:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;To meet or exceed quarterly sales quota&lt;strong&gt; &lt;/strong&gt;by generating revenue&lt;strong&gt; &lt;/strong&gt;from both inbound leads and outbounding&lt;strong&gt; &lt;/strong&gt;prospects&lt;/li&gt;\n&lt;li&gt;To manage the entire sales cycle from prospecting, qualifying, discovery, value matching, presenting, negotiating and closing deals&lt;/li&gt;\n&lt;li&gt;Provide management with accurate forecasts and keep all sales activities recorded in Salesforce&lt;/li&gt;\n&lt;li&gt;Provides value-based/consultative selling of SimilarWeb solutions, by understanding the prospect’s pain points&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;em&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;This is the perfect job for someone&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;who:&lt;/strong&gt;&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Has a minimum of 5 years experience in Mid-Market/Enterprise carrying a quota&lt;/li&gt;\n&lt;li&gt;Demonstrates strong presentation skills, and has experience presenting to clients and stakeholders in Japan&lt;/li&gt;\n&lt;li&gt;Native language proficiency in Japanese. Conversational fluency in English.&lt;/li&gt;\n&lt;li&gt;Track record of hitting numbers in a fast paced environment, has had success self-sourcing meetings in a startup environment&lt;/li&gt;\n&lt;li style=&quot;font-weight: bold;&quot;&gt;&lt;strong&gt;Previous experience in selling SaaS solutions in Data or Analytics or Cloud industries&lt;/strong&gt;&lt;/li&gt;\n&lt;li&gt;Proficiency in Salesforce and MEDDPICC sales process would be an advantage&lt;/li&gt;\n&lt;li&gt;Experience building value-based sales strategy and processes&lt;/li&gt;\n&lt;li&gt;Loves working with data and has strong business acumen across various industries&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Demonstrates learnings/growth from a bad quarter or lost deal&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;&lt;em&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Why you’ll love being a Similarwebber:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;You’ll actually love the product you work with&lt;/strong&gt;: Our customers aren’t our only raving fans. When we asked our employees why they chose to come work at Similarweb, 99% of them said “the product.” Imagine how exciting your job is when you get to work with the most powerful digital intelligence platform in the world.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;You’ll find a home for your big ideas&lt;/strong&gt;:&amp;nbsp; We encourage an open dialogue and empower employees to bring their ideas to the table. You’ll find the resources you need to take initiative and create meaningful change within the organization.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;We offer competitive perks &amp;amp; benefits:&lt;/strong&gt; We take your well-being seriously, and offer competitive compensation packages to all employees. We also put a strong emphasis on community, with regular team outings and happy hours.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;You can grow your career in any direction you choose: &lt;/strong&gt;Interested in becoming a VP or want to transition into a different department? Whether it’s Career Week, personalized coaching, or our ongoing learning solutions, you’ll find all the tools and opportunities you need to develop your career right here.&lt;em&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&lt;strong&gt;Diversity isn’t just a buzzword: &lt;/strong&gt;People want to work in a place where they can be themselves. We strive to create a workplace that is reflective of the communities we serve, where everyone is empowered to bring their full, authentic selves to work. We are committed to inclusivity across race, gender, ethnicity, culture, sexual orientation, age, religion, spirituality, identity and experience. We believe our culture of equality and mutual respect also helps us better understand and serve our customers in a world that is becoming more global, more diverse, and more digital every day.&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;We will handle your application and information related to your application in accordance with the Applicant Privacy Policy available &lt;a href=&quot;https://www.similarweb.com/corp/legal/applicant-privacy-policies/&quot; target=&quot;_blank&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;",
+      "departments": [
+        {
+          "id": 272822,
+          "name": "GTM",
+          "child_ids": [],
+          "parent_id": null
+        }
+      ],
+      "offices": [
+        {
+          "id": 19757,
+          "name": "Tokyo",
+          "location": "Tokyo Prefecture, Japan",
+          "child_ids": [],
+          "parent_id": 245998
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": false,
+      "ai_opt_out_request_url": null
+    }
+  ],
+  "meta": {
+    "total": 2
+  }
+}
